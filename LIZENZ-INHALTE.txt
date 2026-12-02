@@ -1,0 +1,20 @@
+Pädagogische Inhalte – Operation Weihnachtsstern, Version 6.1
+
+Idee, Anforderungen, didaktische Konzeption, redaktionelle Bearbeitung
+und Prüfung: Jutta Aeckersberg.
+Textentwürfe und Programmcode: KI-generiert mit ChatGPT.
+
+Soweit urheberrechtlich geschützt und entsprechend lizenzierbar, stehen
+Geschichte, Aufgabenstellungen, erläuternde Texte und didaktische Materialien
+unter der Creative-Commons-Lizenz Namensnennung – Weitergabe unter gleichen
+Bedingungen 4.0 International (CC BY-SA 4.0).
+
+Namensnennung ist erforderlich. Bearbeitungen, die weitergegeben werden,
+sind unter CC BY-SA 4.0 oder einer entsprechend erlaubten kompatiblen Lizenz
+weiterzugeben. Eine kommerzielle Nutzung ist durch diese Lizenz nicht verboten.
+
+Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/legalcode.de
+Zusammenfassung: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+
+Der Programmcode steht gesondert unter der MIT-Lizenz (LICENSE-CODE.txt).
+Diese Inhaltslizenz ist nicht auf den Programmcode anzuwenden.
